@@ -1,6 +1,14 @@
 dir:
-with builtins;
-
+let
+  inherit (builtins)
+    attrValues
+    filter
+    mapAttrs
+    readDir
+    stringLength
+    substring
+    ;
+in
 let
   nixFiles =
     dir:

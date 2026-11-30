@@ -432,6 +432,7 @@ let
       dashboard = {
         enabled = true;
         # path = "${pkgs.sing-box-dashboard}";
+        path = "/usr/share/sing-box-dashboard";
         update_interval = "0";
       };
     }

@@ -1,4 +1,9 @@
-{ config, secrets, ... }:
+{
+  config,
+  secrets,
+  pkgs,
+  ...
+}:
 
 {
   imports = [
@@ -22,5 +27,27 @@
     freellmapi.enable = true;
     openlist.enable = true;
     transmission.enable = true;
+  };
+
+  services.caddy = {
+    enable = true;
+    extraConfig = ''
+
+      :443 {
+        tls internal
+        reverse_proxy :5244
+      }
+
+      :6868 {
+        root * ${pkgs.ariang}/share/ariang
+        file_server browse
+      }
+
+      :8080 {
+        root * /storage
+        file_server browse
+      }
+
+    '';
   };
 }

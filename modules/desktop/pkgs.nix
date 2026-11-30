@@ -72,5 +72,6 @@
     # ghostty
     # parted
     # ubootTools
+    wl-clipboard-rs
   ];
 }

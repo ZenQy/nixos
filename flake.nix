@@ -17,8 +17,15 @@
       secrets,
     }:
 
-    with builtins;
     let
+      inherit (builtins)
+        attrNames
+        concatMap
+        elem
+        filter
+        listToAttrs
+        readDir
+        ;
       this = import ./pkgs;
       systems = [
         "x86_64-linux"

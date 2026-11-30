@@ -3,6 +3,7 @@ let
   inherit (builtins)
     attrValues
     concatStringsSep
+    filter
     mapAttrs
     ;
 in
@@ -25,7 +26,7 @@ in
 
       knownHosts = {
         vps = {
-          hostNames = map (host: host.ip) (attrValues hosts);
+          hostNames = filter (ip: ip != "10.0.0.1") (map (host: host.ip) (attrValues hosts));
           publicKey = secrets.openssh.ed25519_pub;
         };
         github = {
