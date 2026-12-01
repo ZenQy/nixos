@@ -114,12 +114,12 @@
             "name": null,
             "owner": "tashfeenahmed",
             "repo": "freellmapi",
-            "rev": "v0.16.44",
-            "sha256": "sha256-olgpk4QZOwl0WDjKc6kk6FZ9/hwPKojrggyeu4I334c=",
+            "rev": "v0.16.55",
+            "sha256": "sha256-K/wUw46w56u4+3e6QkMiDcdP27wOms3mJ5rr0iCd8y8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.16.44"
+        "version": "v0.16.55"
     },
     "linux-flippy": {
         "cargoLock": null,
@@ -135,12 +135,12 @@
             "name": null,
             "owner": "unifreq",
             "repo": "linux-6.18.y",
-            "rev": "v6.18.65",
-            "sha256": "sha256-EslthID3yxPtec9rutH3zKoswatcWTnoCqU6aflneKE=",
+            "rev": "v6.18.66",
+            "sha256": "sha256-iLfurGu2QfgzmDROaKbKDoHqhpjCUHcIr9pobjS/07Y=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.18.65"
+        "version": "v6.18.66"
     },
     "mcis": {
         "cargoLock": null,
@@ -167,7 +167,7 @@
         "cargoLock": null,
         "date": null,
         "extract": {
-            "Cargo.lock": "sha256-rK0zF8ZTI5_dFgphPj3s0DhJHTWil6QZ11kJLrD8M04=/Cargo.lock"
+            "Cargo.lock": "sha256-ebERontqGg3occt181wyKtFX+qkphg4dLXu+x6qhZD0=/Cargo.lock"
         },
         "name": "monitor",
         "passthru": null,
@@ -179,18 +179,18 @@
             "name": null,
             "owner": "monitor-probe",
             "repo": "monitor",
-            "rev": "v1.5.2",
-            "sha256": "sha256-rK0zF8ZTI5/dFgphPj3s0DhJHTWil6QZ11kJLrD8M04=",
+            "rev": "v1.6.0",
+            "sha256": "sha256-ebERontqGg3occt181wyKtFX+qkphg4dLXu+x6qhZD0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.5.2"
+        "version": "v1.6.0"
     },
     "monitor-agent": {
         "cargoLock": null,
         "date": null,
         "extract": {
-            "Cargo.lock": "sha256-gpBxLnZNveMi9tnYx4dstF1wjfH7aCER7U8GaTsfsa4=/Cargo.lock"
+            "Cargo.lock": "sha256-M6WmlYcyts3DgD+dGSUYDKJNIp9sgC8InrkbfnX8KY4=/Cargo.lock"
         },
         "name": "monitor-agent",
         "passthru": null,
@@ -202,12 +202,12 @@
             "name": null,
             "owner": "monitor-probe",
             "repo": "agent",
-            "rev": "v1.2.4",
-            "sha256": "sha256-gpBxLnZNveMi9tnYx4dstF1wjfH7aCER7U8GaTsfsa4=",
+            "rev": "v1.3.0",
+            "sha256": "sha256-M6WmlYcyts3DgD+dGSUYDKJNIp9sgC8InrkbfnX8KY4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.2.4"
+        "version": "v1.3.0"
     },
     "monitor-theme-default": {
         "cargoLock": null,
@@ -218,11 +218,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-eMg+oDQ9CsBlB1KEB+rpOvB3Mjn9765UAkyp0WpUwKg=",
+            "sha256": "sha256-S4vbBGTarN30c87DAFbUWlYDX/eV+cw7OIziZxi5Rrg=",
             "type": "url",
-            "url": "https://github.com/monitor-probe/monitor-theme-default/releases/download/v1.4.3/theme.tar.gz"
+            "url": "https://github.com/monitor-probe/monitor-theme-default/releases/download/v1.5.0/theme.tar.gz"
         },
-        "version": "v1.4.3"
+        "version": "v1.5.0"
     },
     "monitor-web-admin": {
         "cargoLock": null,
@@ -238,12 +238,12 @@
             "name": null,
             "owner": "monitor-probe",
             "repo": "monitor",
-            "rev": "v1.5.2",
-            "sha256": "sha256-rK0zF8ZTI5/dFgphPj3s0DhJHTWil6QZ11kJLrD8M04=",
+            "rev": "v1.6.0",
+            "sha256": "sha256-ebERontqGg3occt181wyKtFX+qkphg4dLXu+x6qhZD0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.5.2"
+        "version": "v1.6.0"
     },
     "rtp2httpd": {
         "cargoLock": null,
