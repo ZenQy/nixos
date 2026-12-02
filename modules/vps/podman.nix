@@ -1,6 +1,5 @@
 {
   config,
-  pkgs,
   secrets,
   lib,
   ...
@@ -35,6 +34,7 @@ in
       virtualisation.oci-containers.containers = {
         qd = {
           autoStart = true;
+          pull = "newer";
           image = "qdtoday/qd:lite-latest";
           ports = [ "8923:80" ];
           volumes = [ "qd:/usr/src/app/config" ];
@@ -45,6 +45,7 @@ in
       virtualisation.oci-containers.containers = {
         qinglong = {
           autoStart = true;
+          pull = "newer";
           image = "whyour/qinglong:latest";
           ports = [ "5700:5700" ];
           volumes = [ "qinglong:/ql/data" ];
@@ -55,11 +56,8 @@ in
       virtualisation.oci-containers.containers = {
         traffmonetizer = {
           autoStart = true;
-          image =
-            let
-              tag = if pkgs.stdenv.hostPlatform.isx86_64 then "latest" else "arm64v8";
-            in
-            "traffmonetizer/cli_v2:" + tag;
+          pull = "newer";
+          image = "traffmonetizer/cli_v2:latest";
           cmd = [
             "start"
             "accept"
