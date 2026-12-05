@@ -286,10 +286,9 @@ let
   ];
   outbounds =
     let
-      nodes = import ./nodes.nix;
-      tuicList = nodes.tuic;
-      hysteria2List = nodes.hysteria2;
-      cloudflareList = import ./cloudflare.nix;
+      tuicNodes = sb.tuic.nodes;
+      hysteria2Nodes = sb.hysteria2.nodes;
+      cloudflareNodes = import ./cloudflare.nix;
     in
     sb.nodes
     ++ map (tag: {
@@ -306,7 +305,7 @@ let
         enabled = true;
         alpn = "h3";
       };
-    }) tuicList
+    }) tuicNodes
     ++ map (tag: {
       inherit tag;
       type = "hysteria2";
@@ -319,12 +318,12 @@ let
         enabled = true;
         alpn = "h3";
       };
-    }) hysteria2List
+    }) hysteria2Nodes
     ++ concatLists (
       genList (
         i:
         let
-          server = elemAt cloudflareList i;
+          server = elemAt cloudflareNodes i;
           tag = toString (i + 1);
         in
         [
@@ -333,16 +332,16 @@ let
             type = "vless";
             inherit server;
             server_port = 443;
-            inherit (sb.cloudflare) uuid;
+            inherit (sb.vless) uuid;
             multiplex.enabled = true;
             transport = {
               type = "ws";
               path = "/";
-              headers.Host = sb.cloudflare.host;
+              headers.Host = sb.vless.host;
             };
             tls = {
               enabled = true;
-              server_name = sb.cloudflare.host;
+              server_name = sb.vless.host;
             };
           }
           {
@@ -350,7 +349,7 @@ let
             type = "vless";
             inherit server;
             server_port = 443;
-            inherit (sb.cloudflare) uuid;
+            inherit (sb.vless) uuid;
             transport = {
               type = "ws";
               path = "/";
@@ -364,7 +363,7 @@ let
             };
           }
         ]
-      ) (length cloudflareList)
+      ) (length cloudflareNodes)
     )
     ++ [
       {
@@ -373,8 +372,8 @@ let
         interrupt_exist_connections = true;
         outbounds =
           map (s: s.tag) sb.nodes
-          ++ tuicList
-          ++ hysteria2List
+          ++ tuicNodes
+          ++ hysteria2Nodes
           ++ [
             "cloudflare"
           ];
@@ -393,7 +392,7 @@ let
               "CDN-${tag}"
               "CF-${tag}"
             ]
-          ) (length cloudflareList)
+          ) (length cloudflareNodes)
         );
       }
       {
@@ -409,7 +408,7 @@ let
               [
                 "CDN-${tag}"
               ]
-            ) (length cloudflareList)
+            ) (length cloudflareNodes)
           )
           ++ [ "osaka-1" ];
       }

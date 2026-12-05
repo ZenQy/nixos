@@ -25,11 +25,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1795618348,
-        "narHash": "sha256-Z9GSczziM1BUbyPkplaNlWytX+C0k9UGUf6lOvTyzVg=",
+        "lastModified": 1796450284,
+        "narHash": "sha256-6I99jc7FyvpeKkH7GbpPCksiVhuJWchsy9VHRmh+RD4=",
         "ref": "refs/heads/main",
-        "rev": "2b1bc79210994f28f69cbee156c6e764561dce3e",
-        "revCount": 116,
+        "rev": "47151d8e18bc634d4c399c2d353e9f27f4d74ff9",
+        "revCount": 118,
         "type": "git",
         "url": "ssh://git@github.com/zenqy/nixos-secrets"
       },

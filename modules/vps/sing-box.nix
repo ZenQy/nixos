@@ -6,9 +6,8 @@
 }:
 
 let
+  inherit (builtins) elem;
   host = config.networking.hostName;
-  useVless = host == "osaka-1";
-  useTuic = host == "wawo";
   sb = secrets.sing-box;
   tls = {
     enabled = true;
@@ -46,12 +45,12 @@ let
     type = "vless";
     listen = "::";
     listen_port = 80;
-    users = [ { inherit (sb.cloudflare) uuid; } ];
+    users = [ { inherit (sb.vless) uuid; } ];
     multiplex.enabled = true;
     transport = {
       type = "ws";
       path = "/";
-      headers.Host = sb.cloudflare.host;
+      headers.Host = sb.vless.host;
     };
     tls.enabled = false;
   };
@@ -60,22 +59,9 @@ let
     timestamp = true;
   };
   inbounds =
-    (
-      if useTuic then
-        [
-          tuicNode
-        ]
-      else
-        [ hysteria2Node ]
-    )
-    ++ (
-      if useVless then
-        [
-          vlessNode
-        ]
-      else
-        [ ]
-    );
+    lib.optional (elem host sb.tuic.nodes) tuicNode
+    ++ lib.optional (elem host sb.hysteria2.nodes) hysteria2Node
+    ++ lib.optional (elem host sb.vless.nodes) vlessNode;
   outbounds = [ { type = "direct"; } ];
 in
 {
