@@ -144,7 +144,7 @@ jobs:
           script: |
             nix-collect-garbage -d
             if [[ "${{ env.CMD }}" == 'boot' ]]; then
-              reboot
+              shutdown -r +1
             fi
 
       - name: Telegram notification

@@ -35,7 +35,7 @@ in
         qd = {
           autoStart = true;
           pull = "newer";
-          image = "qdtoday/qd:lite-latest";
+          image = "docker.io/qdtoday/qd:lite-latest";
           ports = [ "8923:80" ];
           volumes = [ "qd:/usr/src/app/config" ];
         };
@@ -46,7 +46,7 @@ in
         qinglong = {
           autoStart = true;
           pull = "newer";
-          image = "whyour/qinglong:latest";
+          image = "docker.io/whyour/qinglong:latest";
           ports = [ "5700:5700" ];
           volumes = [ "qinglong:/ql/data" ];
         };
@@ -57,7 +57,7 @@ in
         traffmonetizer = {
           autoStart = true;
           pull = "newer";
-          image = "traffmonetizer/cli_v2:latest";
+          image = "docker.io/traffmonetizer/cli_v2:latest";
           cmd = [
             "start"
             "accept"

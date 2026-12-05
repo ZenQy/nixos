@@ -287,8 +287,9 @@ let
   outbounds =
     let
       nodes = import ./nodes.nix;
-      tuic-nodes = nodes.tuic;
-      cloudflare-nodes = import ./cloudflare.nix;
+      tuicList = nodes.tuic;
+      hysteria2List = nodes.hysteria2;
+      cloudflareList = import ./cloudflare.nix;
     in
     sb.nodes
     ++ map (tag: {
@@ -305,12 +306,25 @@ let
         enabled = true;
         alpn = "h3";
       };
-    }) tuic-nodes
+    }) tuicList
+    ++ map (tag: {
+      inherit tag;
+      type = "hysteria2";
+      server = "${tag}.${secrets.domain}";
+      server_port = 443;
+      up_mbps = 10;
+      down_mbps = 30;
+      inherit (sb.hysteria2) password;
+      tls = {
+        enabled = true;
+        alpn = "h3";
+      };
+    }) hysteria2List
     ++ concatLists (
       genList (
         i:
         let
-          server = elemAt cloudflare-nodes i;
+          server = elemAt cloudflareList i;
           tag = toString (i + 1);
         in
         [
@@ -350,7 +364,7 @@ let
             };
           }
         ]
-      ) (length cloudflare-nodes)
+      ) (length cloudflareList)
     )
     ++ [
       {
@@ -359,7 +373,8 @@ let
         interrupt_exist_connections = true;
         outbounds =
           map (s: s.tag) sb.nodes
-          ++ tuic-nodes
+          ++ tuicList
+          ++ hysteria2List
           ++ [
             "cloudflare"
           ];
@@ -378,7 +393,7 @@ let
               "CDN-${tag}"
               "CF-${tag}"
             ]
-          ) (length cloudflare-nodes)
+          ) (length cloudflareList)
         );
       }
       {
@@ -394,7 +409,7 @@ let
               [
                 "CDN-${tag}"
               ]
-            ) (length cloudflare-nodes)
+            ) (length cloudflareList)
           )
           ++ [ "osaka-1" ];
       }
@@ -427,7 +442,7 @@ let
       type = "api";
       listen = "::";
       listen_port = 9090;
-      secret = sb.secret;
+      inherit (sb.dashboard) secret;
       access_control_allow_private_network = true;
       dashboard = {
         enabled = true;
