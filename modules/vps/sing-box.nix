@@ -8,6 +8,9 @@
 let
   inherit (builtins) elem;
   host = config.networking.hostName;
+  useTuic = elem host sb.tuic.nodes;
+  useHysteria2 = elem host sb.hysteria2.nodes;
+  useVless = elem host sb.vless.nodes;
   sb = secrets.sing-box;
   tls = {
     enabled = true;
@@ -18,6 +21,7 @@ let
       inherit (sb) dns01_challenge;
     };
   };
+
   tuicNode = {
     tag = "tuic";
     type = "tuic";
@@ -54,21 +58,37 @@ let
     };
     tls.enabled = false;
   };
+
   log = {
     level = "info";
     timestamp = true;
   };
   inbounds =
-    lib.optional (elem host sb.tuic.nodes) tuicNode
-    ++ lib.optional (elem host sb.hysteria2.nodes) hysteria2Node
-    ++ lib.optional (elem host sb.vless.nodes) vlessNode;
+    lib.optional useTuic tuicNode
+    ++ lib.optional useHysteria2 hysteria2Node
+    ++ lib.optional useVless vlessNode;
   outbounds = [ { type = "direct"; } ];
 in
 {
   services.sing-box = {
-    enable = lib.mkDefault true;
+    enable = useTuic || useHysteria2 || useVless;
     settings = {
       inherit log inbounds outbounds;
     };
   };
+
+  networking.nftables = {
+    enable = useHysteria2;
+    checkRuleset = false;
+    tables.hysteria = {
+      family = "inet";
+      content = ''
+        chain prerouting {
+          type nat hook prerouting priority dstnat; policy accept;
+          iifname eth0 udp dport ${toString sb.hysteria2.portStart}-${toString sb.hysteria2.portEnd} counter redirect to :443
+        }
+      '';
+    };
+  };
+
 }

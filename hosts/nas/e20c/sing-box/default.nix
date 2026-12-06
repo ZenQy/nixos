@@ -6,10 +6,10 @@
 
 let
   inherit (builtins)
-    concatLists
-    genList
     length
     elemAt
+    genList
+    concatLists
     ;
   sb = secrets.sing-box;
   tproxy_port = 12345;
@@ -210,7 +210,7 @@ let
       }
       {
         rule_set = "geosite-category-ai-!cn.srs";
-        outbound = "ai";
+        outbound = "AI";
       }
       {
         rule_set = [
@@ -310,9 +310,14 @@ let
       inherit tag;
       type = "hysteria2";
       server = "${tag}.${secrets.domain}";
-      server_port = 443;
+      # server_port = 443;
+      server_ports = [
+        "443"
+        "${toString sb.hysteria2.portStart}:${toString sb.hysteria2.portEnd}"
+      ];
+      hop_interval_max = "60s";
       up_mbps = 10;
-      down_mbps = 30;
+      down_mbps = 60;
       inherit (sb.hysteria2) password;
       tls = {
         enabled = true;
@@ -396,7 +401,7 @@ let
         );
       }
       {
-        tag = "ai";
+        tag = "AI";
         type = "urltest";
         outbounds =
           concatLists (

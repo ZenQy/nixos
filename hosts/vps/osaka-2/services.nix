@@ -22,8 +22,6 @@
     };
   };
   services = {
-    sing-box.enable = false;
-
     caddy = {
       enable = true;
       extraConfig = ''
