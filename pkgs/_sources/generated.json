@@ -13,12 +13,12 @@
             "name": null,
             "owner": "lin-snow",
             "repo": "Ech0",
-            "rev": "v5.9.8",
-            "sha256": "sha256-8JJsBrJJE0xTV3aT13NxVY7Xyj0ua5lrViqgtGXoAio=",
+            "rev": "v6.0.0",
+            "sha256": "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v5.9.8"
+        "version": "v6.0.0"
     },
     "Ech0-web": {
         "cargoLock": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "lin-snow",
             "repo": "Ech0",
-            "rev": "v5.9.8",
-            "sha256": "sha256-8JJsBrJJE0xTV3aT13NxVY7Xyj0ua5lrViqgtGXoAio=",
+            "rev": "v6.0.0",
+            "sha256": "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v5.9.8"
+        "version": "v6.0.0"
     },
     "ampart": {
         "cargoLock": null,
@@ -94,11 +94,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-O2le6TgeQC5fCqGeJJHw/1pluivtRu8dv8g0e/CSOLs=",
+            "sha256": "sha256-Xi4mnx+MC3zZqi56kY/O9p5NnzuOwY/FRsS7XVjcFqQ=",
             "type": "url",
-            "url": "https://github.com/ZenQy/scel2dict/releases/download/v2026.11.02/zenith.dict"
+            "url": "https://github.com/ZenQy/scel2dict/releases/download/v2026.12.02/zenith.dict"
         },
-        "version": "v2026.11.02"
+        "version": "v2026.12.02"
     },
     "freellmapi": {
         "cargoLock": null,
@@ -114,12 +114,12 @@
             "name": null,
             "owner": "tashfeenahmed",
             "repo": "freellmapi",
-            "rev": "v0.16.55",
-            "sha256": "sha256-K/wUw46w56u4+3e6QkMiDcdP27wOms3mJ5rr0iCd8y8=",
+            "rev": "v0.16.67",
+            "sha256": "sha256-+Te62jKLArTtz5oT7LudlEWmkYJUHwJ2M16NT0iZ+Ac=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.16.55"
+        "version": "v0.16.67"
     },
     "linux-flippy": {
         "cargoLock": null,
@@ -275,11 +275,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-eX5q0zQE1HSsHWFDCuStkNFNgLsVRq6UIAulfHPs8xc=",
+            "sha256": "sha256-OlwvVs7l5RAmzPFhQqMErCQ/VpbfIbeMpiVYCZqf/4s=",
             "type": "url",
-            "url": "https://github.com/ZenQy/wallpaper/releases/download/v2026.11.03/wallpaper.tar.gz"
+            "url": "https://github.com/ZenQy/wallpaper/releases/download/v2026.12.04/wallpaper.tar.gz"
         },
-        "version": "v2026.11.03"
+        "version": "v2026.12.04"
     },
     "yx-tools": {
         "cargoLock": null,

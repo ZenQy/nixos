@@ -8,24 +8,24 @@
 {
   Ech0 = {
     pname = "Ech0";
-    version = "v5.9.8";
+    version = "v6.0.0";
     src = fetchFromGitHub {
       owner = "lin-snow";
       repo = "Ech0";
-      rev = "v5.9.8";
+      rev = "v6.0.0";
       fetchSubmodules = false;
-      sha256 = "sha256-8JJsBrJJE0xTV3aT13NxVY7Xyj0ua5lrViqgtGXoAio=";
+      sha256 = "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=";
     };
   };
   Ech0-web = {
     pname = "Ech0-web";
-    version = "v5.9.8";
+    version = "v6.0.0";
     src = fetchFromGitHub {
       owner = "lin-snow";
       repo = "Ech0";
-      rev = "v5.9.8";
+      rev = "v6.0.0";
       fetchSubmodules = false;
-      sha256 = "sha256-8JJsBrJJE0xTV3aT13NxVY7Xyj0ua5lrViqgtGXoAio=";
+      sha256 = "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=";
     };
   };
   ampart = {
@@ -55,21 +55,21 @@
   };
   fcitx5-pinyin-zenith = {
     pname = "fcitx5-pinyin-zenith";
-    version = "v2026.11.02";
+    version = "v2026.12.02";
     src = fetchurl {
-      url = "https://github.com/ZenQy/scel2dict/releases/download/v2026.11.02/zenith.dict";
-      sha256 = "sha256-O2le6TgeQC5fCqGeJJHw/1pluivtRu8dv8g0e/CSOLs=";
+      url = "https://github.com/ZenQy/scel2dict/releases/download/v2026.12.02/zenith.dict";
+      sha256 = "sha256-Xi4mnx+MC3zZqi56kY/O9p5NnzuOwY/FRsS7XVjcFqQ=";
     };
   };
   freellmapi = {
     pname = "freellmapi";
-    version = "v0.16.55";
+    version = "v0.16.67";
     src = fetchFromGitHub {
       owner = "tashfeenahmed";
       repo = "freellmapi";
-      rev = "v0.16.55";
+      rev = "v0.16.67";
       fetchSubmodules = false;
-      sha256 = "sha256-K/wUw46w56u4+3e6QkMiDcdP27wOms3mJ5rr0iCd8y8=";
+      sha256 = "sha256-+Te62jKLArTtz5oT7LudlEWmkYJUHwJ2M16NT0iZ+Ac=";
     };
   };
   linux-flippy = {
@@ -154,10 +154,10 @@
   };
   wallpapers = {
     pname = "wallpapers";
-    version = "v2026.11.03";
+    version = "v2026.12.04";
     src = fetchurl {
-      url = "https://github.com/ZenQy/wallpaper/releases/download/v2026.11.03/wallpaper.tar.gz";
-      sha256 = "sha256-eX5q0zQE1HSsHWFDCuStkNFNgLsVRq6UIAulfHPs8xc=";
+      url = "https://github.com/ZenQy/wallpaper/releases/download/v2026.12.04/wallpaper.tar.gz";
+      sha256 = "sha256-OlwvVs7l5RAmzPFhQqMErCQ/VpbfIbeMpiVYCZqf/4s=";
     };
   };
   yx-tools = {

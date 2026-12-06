@@ -9,7 +9,7 @@ buildGo127Module (finalAttrs: {
   inherit (source) pname version src;
 
   proxyVendor = true;
-  vendorHash = "sha256-twd8q1tstMovN43aq8y+wE9T23TLT+5F4E2HQp5ICzE=";
+  vendorHash = "sha256-1CLe/ur6i14h/iwUAMEZW5c0q+fguKfqiI+cAny9e28=";
 
   preConfigure = ''
     rm -rf template/dist
