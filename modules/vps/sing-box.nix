@@ -54,7 +54,9 @@ let
     transport = {
       type = "ws";
       path = "/";
-      headers.Host = sb.vless.host;
+      headers.Host = sb.vless.host.cdn;
+      max_early_data = 2048;
+      early_data_header_name = "Sec-WebSocket-Protocol";
     };
     tls.enabled = false;
   };

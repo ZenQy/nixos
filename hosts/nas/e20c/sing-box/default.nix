@@ -6,10 +6,11 @@
 
 let
   inherit (builtins)
-    length
+    attrNames
+    concatMap
     elemAt
     genList
-    concatLists
+    length
     ;
   sb = secrets.sing-box;
   tproxy_port = 12345;
@@ -157,7 +158,6 @@ let
         format = "binary";
         url = "https://raw.githubusercontent.com/SagerNet/sing-geosite/refs/heads/rule-set/geosite-category-ai-!cn.srs";
         update_interval = "10d";
-
       }
     ];
     rules = [
@@ -289,6 +289,9 @@ let
       tuicNodes = sb.tuic.nodes;
       hysteria2Nodes = sb.hysteria2.nodes;
       cloudflareNodes = import ./cloudflare.nix;
+      hosts = sb.vless.host;
+      hostNames = attrNames hosts;
+      cfCount = length cloudflareNodes;
     in
     sb.nodes
     ++ map (tag: {
@@ -310,12 +313,9 @@ let
       inherit tag;
       type = "hysteria2";
       server = "${tag}.${secrets.domain}";
-      # server_port = 443;
       server_ports = [
-        "443"
         "${toString sb.hysteria2.portStart}:${toString sb.hysteria2.portEnd}"
       ];
-      hop_interval_max = "60s";
       up_mbps = 10;
       down_mbps = 60;
       inherit (sb.hysteria2) password;
@@ -324,52 +324,28 @@ let
         alpn = "h3";
       };
     }) hysteria2Nodes
-    ++ concatLists (
-      genList (
-        i:
-        let
-          server = elemAt cloudflareNodes i;
-          tag = toString (i + 1);
-        in
-        [
-          {
-            tag = "CDN-${tag}";
-            type = "vless";
-            inherit server;
-            server_port = 443;
-            inherit (sb.vless) uuid;
-            multiplex.enabled = true;
-            transport = {
-              type = "ws";
-              path = "/";
-              headers.Host = sb.vless.host;
-            };
-            tls = {
-              enabled = true;
-              server_name = sb.vless.host;
-            };
-          }
-          {
-            tag = "CF-${tag}";
-            type = "vless";
-            inherit server;
-            server_port = 443;
-            inherit (sb.vless) uuid;
-            transport = {
-              type = "ws";
-              path = "/";
-              headers.Host = "cf.${secrets.domain}";
-              max_early_data = 2048;
-              early_data_header_name = "Sec-WebSocket-Protocol";
-            };
-            tls = {
-              enabled = true;
-              server_name = "cf.${secrets.domain}";
-            };
-          }
-        ]
-      ) (length cloudflareNodes)
-    )
+    ++ concatMap (
+      hn:
+      genList (i: {
+        tag = "${hn}-${toString (i + 1)}";
+        type = "vless";
+        server = elemAt cloudflareNodes i;
+        server_port = 443;
+        inherit (sb.vless) uuid;
+        multiplex.enabled = hn == "cdn";
+        transport = {
+          type = "ws";
+          path = "/";
+          headers.Host = hosts.${hn};
+          max_early_data = 2048;
+          early_data_header_name = "Sec-WebSocket-Protocol";
+        };
+        tls = {
+          enabled = true;
+          server_name = hosts.${hn};
+        };
+      }) cfCount
+    ) hostNames
     ++ [
       {
         tag = "proxy";
@@ -387,35 +363,14 @@ let
         tag = "cloudflare";
         type = "selector";
         interrupt_exist_connections = true;
-        outbounds = concatLists (
-          genList (
-            i:
-            let
-              tag = toString (i + 1);
-            in
-            [
-              "CDN-${tag}"
-              "CF-${tag}"
-            ]
-          ) (length cloudflareNodes)
-        );
+        outbounds = concatMap (hn: genList (i: "${hn}-${toString (i + 1)}") cfCount) hostNames;
       }
       {
         tag = "AI";
         type = "urltest";
-        outbounds =
-          concatLists (
-            genList (
-              i:
-              let
-                tag = toString (i + 1);
-              in
-              [
-                "CDN-${tag}"
-              ]
-            ) (length cloudflareNodes)
-          )
-          ++ [ "osaka-1" ];
+        outbounds = genList (i: "cdn-${toString (i + 1)}") cfCount ++ [
+          "osaka-1"
+        ];
       }
       {
         tag = "direct";
