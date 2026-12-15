@@ -63,24 +63,24 @@
   };
   freellmapi = {
     pname = "freellmapi";
-    version = "v0.16.67";
+    version = "v0.16.72";
     src = fetchFromGitHub {
       owner = "tashfeenahmed";
       repo = "freellmapi";
-      rev = "v0.16.67";
+      rev = "v0.16.72";
       fetchSubmodules = false;
-      sha256 = "sha256-+Te62jKLArTtz5oT7LudlEWmkYJUHwJ2M16NT0iZ+Ac=";
+      sha256 = "sha256-VIURKtaJKP/WqzJ8sczalbOR9TUiG7xmiw2/siJrX3o=";
     };
   };
   linux-flippy = {
     pname = "linux-flippy";
-    version = "v6.18.66";
+    version = "v6.18.68";
     src = fetchFromGitHub {
       owner = "unifreq";
       repo = "linux-6.18.y";
-      rev = "v6.18.66";
+      rev = "v6.18.68";
       fetchSubmodules = false;
-      sha256 = "sha256-iLfurGu2QfgzmDROaKbKDoHqhpjCUHcIr9pobjS/07Y=";
+      sha256 = "sha256-ctnqokIdVZsscR7nvZaj/0ggF0Q7fvRMbwbGov89x5Q=";
     };
   };
   mcis = {
@@ -96,30 +96,30 @@
   };
   monitor = {
     pname = "monitor";
-    version = "v1.6.0";
+    version = "v1.6.1";
     src = fetchFromGitHub {
       owner = "monitor-probe";
       repo = "monitor";
-      rev = "v1.6.0";
+      rev = "v1.6.1";
       fetchSubmodules = false;
-      sha256 = "sha256-ebERontqGg3occt181wyKtFX+qkphg4dLXu+x6qhZD0=";
+      sha256 = "sha256-ulnbhoAoatWDKWfCs6pCBbNLZVMiMs94/9/pjAt/9y0=";
     };
     extract = {
-      "Cargo.lock" = ./. + "/sha256-ebERontqGg3occt181wyKtFX+qkphg4dLXu+x6qhZD0=/Cargo.lock";
+      "Cargo.lock" = ./. + "/sha256-ulnbhoAoatWDKWfCs6pCBbNLZVMiMs94_9_pjAt_9y0=/Cargo.lock";
     };
   };
   monitor-agent = {
     pname = "monitor-agent";
-    version = "v1.3.0";
+    version = "v1.3.1";
     src = fetchFromGitHub {
       owner = "monitor-probe";
       repo = "agent";
-      rev = "v1.3.0";
+      rev = "v1.3.1";
       fetchSubmodules = false;
-      sha256 = "sha256-M6WmlYcyts3DgD+dGSUYDKJNIp9sgC8InrkbfnX8KY4=";
+      sha256 = "sha256-e26383aTu9eFn3R9YV9iFkjMsevL59h+sX+e9qNKBCA=";
     };
     extract = {
-      "Cargo.lock" = ./. + "/sha256-M6WmlYcyts3DgD+dGSUYDKJNIp9sgC8InrkbfnX8KY4=/Cargo.lock";
+      "Cargo.lock" = ./. + "/sha256-e26383aTu9eFn3R9YV9iFkjMsevL59h+sX+e9qNKBCA=/Cargo.lock";
     };
   };
   monitor-theme-default = {
@@ -132,13 +132,13 @@
   };
   monitor-web-admin = {
     pname = "monitor-web-admin";
-    version = "v1.6.0";
+    version = "v1.6.1";
     src = fetchFromGitHub {
       owner = "monitor-probe";
       repo = "monitor";
-      rev = "v1.6.0";
+      rev = "v1.6.1";
       fetchSubmodules = false;
-      sha256 = "sha256-ebERontqGg3occt181wyKtFX+qkphg4dLXu+x6qhZD0=";
+      sha256 = "sha256-ulnbhoAoatWDKWfCs6pCBbNLZVMiMs94/9/pjAt/9y0=";
     };
   };
   rtp2httpd = {
