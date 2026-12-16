@@ -62,3 +62,8 @@ extract = ["Cargo.lock"]
 [mcis]
 src.github = "Leo-Mu/montecarlo-ip-searcher"
 fetch.github = "Leo-Mu/montecarlo-ip-searcher"
+
+[credit-remind]
+src.github = "ZenQy/credit-remind"
+fetch.github = "ZenQy/credit-remind"
+extract = ["Cargo.lock"]

@@ -6,6 +6,20 @@
   dockerTools,
 }:
 {
+  credit-remind = {
+    pname = "credit-remind";
+    version = "v0.0.1";
+    src = fetchFromGitHub {
+      owner = "ZenQy";
+      repo = "credit-remind";
+      rev = "v0.0.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D/HS6OfC4A=";
+    };
+    extract = {
+      "Cargo.lock" = ./. + "/sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D_HS6OfC4A=/Cargo.lock";
+    };
+  };
   Ech0 = {
     pname = "Ech0";
     version = "v6.1.0";
