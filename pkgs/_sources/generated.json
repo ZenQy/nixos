@@ -13,12 +13,12 @@
             "name": null,
             "owner": "lin-snow",
             "repo": "Ech0",
-            "rev": "v6.0.0",
-            "sha256": "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=",
+            "rev": "v6.0.1",
+            "sha256": "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.0.0"
+        "version": "v6.0.1"
     },
     "Ech0-web": {
         "cargoLock": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "lin-snow",
             "repo": "Ech0",
-            "rev": "v6.0.0",
-            "sha256": "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=",
+            "rev": "v6.0.1",
+            "sha256": "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.0.0"
+        "version": "v6.0.1"
     },
     "ampart": {
         "cargoLock": null,
@@ -114,12 +114,12 @@
             "name": null,
             "owner": "tashfeenahmed",
             "repo": "freellmapi",
-            "rev": "v0.16.72",
-            "sha256": "sha256-VIURKtaJKP/WqzJ8sczalbOR9TUiG7xmiw2/siJrX3o=",
+            "rev": "v0.16.80",
+            "sha256": "sha256-1gSkAedfLLP01ynKyRn9WPyshDla3EEnNxbYMFOlwrg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.16.72"
+        "version": "v0.16.80"
     },
     "linux-flippy": {
         "cargoLock": null,
@@ -135,12 +135,12 @@
             "name": null,
             "owner": "unifreq",
             "repo": "linux-6.18.y",
-            "rev": "v6.18.68",
-            "sha256": "sha256-ctnqokIdVZsscR7nvZaj/0ggF0Q7fvRMbwbGov89x5Q=",
+            "rev": "v6.18.70",
+            "sha256": "sha256-QiOa+fWOcI/mn2sK4F3sSyHS4ZNgKoaO9dagy3hw2lY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.18.68"
+        "version": "v6.18.70"
     },
     "mcis": {
         "cargoLock": null,

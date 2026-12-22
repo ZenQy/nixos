@@ -8,24 +8,24 @@
 {
   Ech0 = {
     pname = "Ech0";
-    version = "v6.0.0";
+    version = "v6.0.1";
     src = fetchFromGitHub {
       owner = "lin-snow";
       repo = "Ech0";
-      rev = "v6.0.0";
+      rev = "v6.0.1";
       fetchSubmodules = false;
-      sha256 = "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=";
+      sha256 = "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=";
     };
   };
   Ech0-web = {
     pname = "Ech0-web";
-    version = "v6.0.0";
+    version = "v6.0.1";
     src = fetchFromGitHub {
       owner = "lin-snow";
       repo = "Ech0";
-      rev = "v6.0.0";
+      rev = "v6.0.1";
       fetchSubmodules = false;
-      sha256 = "sha256-FkIqMphMjlkrlmz0rtPc3GUgneVKsKO12Fpf/U9DXLc=";
+      sha256 = "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=";
     };
   };
   ampart = {
@@ -63,24 +63,24 @@
   };
   freellmapi = {
     pname = "freellmapi";
-    version = "v0.16.72";
+    version = "v0.16.80";
     src = fetchFromGitHub {
       owner = "tashfeenahmed";
       repo = "freellmapi";
-      rev = "v0.16.72";
+      rev = "v0.16.80";
       fetchSubmodules = false;
-      sha256 = "sha256-VIURKtaJKP/WqzJ8sczalbOR9TUiG7xmiw2/siJrX3o=";
+      sha256 = "sha256-1gSkAedfLLP01ynKyRn9WPyshDla3EEnNxbYMFOlwrg=";
     };
   };
   linux-flippy = {
     pname = "linux-flippy";
-    version = "v6.18.68";
+    version = "v6.18.70";
     src = fetchFromGitHub {
       owner = "unifreq";
       repo = "linux-6.18.y";
-      rev = "v6.18.68";
+      rev = "v6.18.70";
       fetchSubmodules = false;
-      sha256 = "sha256-ctnqokIdVZsscR7nvZaj/0ggF0Q7fvRMbwbGov89x5Q=";
+      sha256 = "sha256-QiOa+fWOcI/mn2sK4F3sSyHS4ZNgKoaO9dagy3hw2lY=";
     };
   };
   mcis = {
