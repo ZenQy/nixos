@@ -7,7 +7,7 @@
 buildNpmPackage (finalAttrs: {
   inherit (source) pname version src;
 
-  npmDepsHash = "sha256-teVDUjajExFIgYAh4Rg3KCmwZQZyaTgu9YTM8OTw6cI=";
+  npmDepsHash = "sha256-k0pGK6N4P5r5u2zPX5USMNfAS3sy6iwX7Sac1ytIPGY=";
 
   # The prepack script runs the build script, which we'd rather do in the build phase.
   npmPackFlags = [ "--ignore-scripts" ];

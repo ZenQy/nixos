@@ -8,24 +8,24 @@
 {
   Ech0 = {
     pname = "Ech0";
-    version = "v6.0.1";
+    version = "v6.1.0";
     src = fetchFromGitHub {
       owner = "lin-snow";
       repo = "Ech0";
-      rev = "v6.0.1";
+      rev = "v6.1.0";
       fetchSubmodules = false;
-      sha256 = "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=";
+      sha256 = "sha256-fsY7hG58aNk473Ji9V01rpp2liJr9edVB4VEqq2DUlk=";
     };
   };
   Ech0-web = {
     pname = "Ech0-web";
-    version = "v6.0.1";
+    version = "v6.1.0";
     src = fetchFromGitHub {
       owner = "lin-snow";
       repo = "Ech0";
-      rev = "v6.0.1";
+      rev = "v6.1.0";
       fetchSubmodules = false;
-      sha256 = "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=";
+      sha256 = "sha256-fsY7hG58aNk473Ji9V01rpp2liJr9edVB4VEqq2DUlk=";
     };
   };
   ampart = {
@@ -63,24 +63,24 @@
   };
   freellmapi = {
     pname = "freellmapi";
-    version = "v0.16.80";
+    version = "v0.16.90";
     src = fetchFromGitHub {
       owner = "tashfeenahmed";
       repo = "freellmapi";
-      rev = "v0.16.80";
+      rev = "v0.16.90";
       fetchSubmodules = false;
-      sha256 = "sha256-1gSkAedfLLP01ynKyRn9WPyshDla3EEnNxbYMFOlwrg=";
+      sha256 = "sha256-CGn3aKj043yek4xhi30bdpumNFhYMqQsH9TTYH9ZxyE=";
     };
   };
   linux-flippy = {
     pname = "linux-flippy";
-    version = "v6.18.70";
+    version = "v6.18.71";
     src = fetchFromGitHub {
       owner = "unifreq";
       repo = "linux-6.18.y";
-      rev = "v6.18.70";
+      rev = "v6.18.71";
       fetchSubmodules = false;
-      sha256 = "sha256-QiOa+fWOcI/mn2sK4F3sSyHS4ZNgKoaO9dagy3hw2lY=";
+      sha256 = "sha256-qvLIocso6DCOFdscu5nhC2FzkOJD8l+emlwOmyVsIjk=";
     };
   };
   mcis = {
@@ -143,13 +143,13 @@
   };
   rtp2httpd = {
     pname = "rtp2httpd";
-    version = "v3.17.2";
+    version = "v3.18.1";
     src = fetchFromGitHub {
       owner = "stackia";
       repo = "rtp2httpd";
-      rev = "v3.17.2";
+      rev = "v3.18.1";
       fetchSubmodules = false;
-      sha256 = "sha256-jOxWN2I5rq2Fbb61EjjIuG8q64Nklfg3l8iJ9RM8cUE=";
+      sha256 = "sha256-ZMsZaTeIgwPyRf5/km02NY6H2pi/EdO3m2iGyoATJk4=";
     };
   };
   wallpapers = {

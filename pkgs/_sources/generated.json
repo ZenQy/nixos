@@ -13,12 +13,12 @@
             "name": null,
             "owner": "lin-snow",
             "repo": "Ech0",
-            "rev": "v6.0.1",
-            "sha256": "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=",
+            "rev": "v6.1.0",
+            "sha256": "sha256-fsY7hG58aNk473Ji9V01rpp2liJr9edVB4VEqq2DUlk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.0.1"
+        "version": "v6.1.0"
     },
     "Ech0-web": {
         "cargoLock": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "lin-snow",
             "repo": "Ech0",
-            "rev": "v6.0.1",
-            "sha256": "sha256-FVQiba8aGUN/eiaWm1uAO45lBXF6x1rMwPDeCjlNgjk=",
+            "rev": "v6.1.0",
+            "sha256": "sha256-fsY7hG58aNk473Ji9V01rpp2liJr9edVB4VEqq2DUlk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.0.1"
+        "version": "v6.1.0"
     },
     "ampart": {
         "cargoLock": null,
@@ -114,12 +114,12 @@
             "name": null,
             "owner": "tashfeenahmed",
             "repo": "freellmapi",
-            "rev": "v0.16.80",
-            "sha256": "sha256-1gSkAedfLLP01ynKyRn9WPyshDla3EEnNxbYMFOlwrg=",
+            "rev": "v0.16.90",
+            "sha256": "sha256-CGn3aKj043yek4xhi30bdpumNFhYMqQsH9TTYH9ZxyE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.16.80"
+        "version": "v0.16.90"
     },
     "linux-flippy": {
         "cargoLock": null,
@@ -135,12 +135,12 @@
             "name": null,
             "owner": "unifreq",
             "repo": "linux-6.18.y",
-            "rev": "v6.18.70",
-            "sha256": "sha256-QiOa+fWOcI/mn2sK4F3sSyHS4ZNgKoaO9dagy3hw2lY=",
+            "rev": "v6.18.71",
+            "sha256": "sha256-qvLIocso6DCOFdscu5nhC2FzkOJD8l+emlwOmyVsIjk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v6.18.70"
+        "version": "v6.18.71"
     },
     "mcis": {
         "cargoLock": null,
@@ -259,12 +259,12 @@
             "name": null,
             "owner": "stackia",
             "repo": "rtp2httpd",
-            "rev": "v3.17.2",
-            "sha256": "sha256-jOxWN2I5rq2Fbb61EjjIuG8q64Nklfg3l8iJ9RM8cUE=",
+            "rev": "v3.18.1",
+            "sha256": "sha256-ZMsZaTeIgwPyRf5/km02NY6H2pi/EdO3m2iGyoATJk4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.17.2"
+        "version": "v3.18.1"
     },
     "wallpapers": {
         "cargoLock": null,

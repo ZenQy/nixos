@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
   pnpmDeps = fetchPnpmDeps {
     inherit (source) pname version src;
     sourceRoot = "${finalAttrs.src.name}/web";
-    hash = "sha256-I6D5BV8cohaoomXY9T0iRrHGR0OAr2jv7I+/xZvhNzQ=";
+    hash = "sha256-rfJzqv/DcXeWfkj9ODpHwNytU+6JD9hY8ECWNsknM38=";
     fetcherVersion = 4;
   };
 
