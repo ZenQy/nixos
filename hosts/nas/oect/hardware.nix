@@ -10,8 +10,8 @@
 
   hardware.deviceTree = {
     enable = true;
-    name = "rockchip/rk3566-wxy-oec-turbo-4g.dtb";
-    filter = "*oec*.dtb";
+    name = "rockchip/rk3566-onething-edge-cube.dtb";
+    filter = "*onething*.dtb";
   };
 
   boot = {
@@ -23,7 +23,8 @@
       "console=ttyS0,1500000"
       "console=tty0"
     ];
-    kernelPackages = pkgs.linuxPackagesFor pkgs.linux-flippy;
+    kernelPackages = pkgs.linuxPackages_latest;
+    # kernelPackages = pkgs.linuxPackagesFor pkgs.linux-flippy;
   };
 
   fileSystems =

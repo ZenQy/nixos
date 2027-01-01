@@ -22,7 +22,8 @@
     kernelParams = [
       "console=ttyS0,1500000"
     ];
-    kernelPackages = pkgs.linuxPackagesFor pkgs.linux-flippy;
+    kernelPackages = pkgs.linuxPackages_latest;
+    # kernelPackages = pkgs.linuxPackagesFor pkgs.linux-flippy;
   };
 
   fileSystems =

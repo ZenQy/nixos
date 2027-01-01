@@ -44,6 +44,14 @@
           file_server browse
         }
 
+        d.${secrets.domain} {
+        	reverse_proxy :3000
+        }
+
+        card.${secrets.domain} {
+        	reverse_proxy :3000
+        }
+
       '';
     };
 
@@ -58,6 +66,21 @@
     #     ROCKET_PORT = 8222;
     #   };
     # };
+  };
+
+  systemd.services.credit-remind = {
+    description = "信用卡还款提醒";
+    after = [ "network.target" ];
+    wantedBy = [ "multi-user.target" ];
+    serviceConfig = {
+      StateDirectory = "credit-remind";
+      WorkingDirectory = "/var/lib/credit-remind";
+      ExecStart = ''
+        ${pkgs.credit-remind}/bin/credit-remind
+      '';
+      RestartSec = 5;
+      Restart = "on-failure";
+    };
   };
 
   # environment.systemPackages = with pkgs; [
