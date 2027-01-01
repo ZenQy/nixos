@@ -72,6 +72,9 @@
     description = "信用卡还款提醒";
     after = [ "network.target" ];
     wantedBy = [ "multi-user.target" ];
+    environment = {
+      STATIC_DIR = "${pkgs.credit-remind}/share";
+    };
     serviceConfig = {
       StateDirectory = "credit-remind";
       WorkingDirectory = "/var/lib/credit-remind";

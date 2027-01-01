@@ -21,6 +21,11 @@ rustPlatform.buildRustPackage {
     "--locked"
   ];
 
+  postInstall = ''
+    cd static
+    find . -type f -exec install -Dm644 {} "$out/share/{}" \;
+  '';
+
   meta = {
     description = "信用卡还款提醒";
     homepage = "https://github.com/ZenQy/credit-remind";
