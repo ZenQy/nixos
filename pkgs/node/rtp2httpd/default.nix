@@ -15,7 +15,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   pnpmDeps = fetchPnpmDeps {
     inherit (source) pname version src;
-    hash = "sha256-uDb/NHsunVJq9/dbxPa5oiXlF91I24AuTCDN9jsOhKo=";
+    hash = "sha256-zlXzEWyA3cFVJRwWNmb4+/I6mcOxGro8YqxYPpvqn+0=";
     fetcherVersion = 4;
   };
 

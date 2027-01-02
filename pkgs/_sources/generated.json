@@ -62,6 +62,29 @@
         },
         "version": "v1.4.1"
     },
+    "credit-remind": {
+        "cargoLock": null,
+        "date": null,
+        "extract": {
+            "Cargo.lock": "sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D_HS6OfC4A=/Cargo.lock"
+        },
+        "name": "credit-remind",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "ZenQy",
+            "repo": "credit-remind",
+            "rev": "v0.0.1",
+            "sha256": "sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D/HS6OfC4A=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.0.1"
+    },
     "einat": {
         "cargoLock": null,
         "date": null,
@@ -94,11 +117,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Xi4mnx+MC3zZqi56kY/O9p5NnzuOwY/FRsS7XVjcFqQ=",
+            "sha256": "sha256-3BxSQ54plx/ZHRRctCJnBsjrxCVQvLytrXRRb5LH9ko=",
             "type": "url",
-            "url": "https://github.com/ZenQy/scel2dict/releases/download/v2026.12.02/zenith.dict"
+            "url": "https://github.com/ZenQy/scel2dict/releases/download/v2027.01.02/zenith.dict"
         },
-        "version": "v2026.12.02"
+        "version": "v2027.01.02"
     },
     "freellmapi": {
         "cargoLock": null,
@@ -114,12 +137,12 @@
             "name": null,
             "owner": "tashfeenahmed",
             "repo": "freellmapi",
-            "rev": "v0.16.90",
-            "sha256": "sha256-CGn3aKj043yek4xhi30bdpumNFhYMqQsH9TTYH9ZxyE=",
+            "rev": "v0.16.94",
+            "sha256": "sha256-osnQlBnqZT4mqj8rb5SzYsga8Ke2mOfJqxXRYd0jRas=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.16.90"
+        "version": "v0.16.94"
     },
     "linux-flippy": {
         "cargoLock": null,
@@ -259,12 +282,12 @@
             "name": null,
             "owner": "stackia",
             "repo": "rtp2httpd",
-            "rev": "v3.18.1",
-            "sha256": "sha256-ZMsZaTeIgwPyRf5/km02NY6H2pi/EdO3m2iGyoATJk4=",
+            "rev": "v3.19.0",
+            "sha256": "sha256-yf5q547IC/BTIr3Eq3T7OA1fbDUmmA1i6+5DKt5Ysfo=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.18.1"
+        "version": "v3.19.0"
     },
     "wallpapers": {
         "cargoLock": null,

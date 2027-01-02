@@ -6,20 +6,6 @@
   dockerTools,
 }:
 {
-  credit-remind = {
-    pname = "credit-remind";
-    version = "v0.0.1";
-    src = fetchFromGitHub {
-      owner = "ZenQy";
-      repo = "credit-remind";
-      rev = "v0.0.1";
-      fetchSubmodules = false;
-      sha256 = "sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D/HS6OfC4A=";
-    };
-    extract = {
-      "Cargo.lock" = ./. + "/sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D_HS6OfC4A=/Cargo.lock";
-    };
-  };
   Ech0 = {
     pname = "Ech0";
     version = "v6.1.0";
@@ -53,6 +39,20 @@
       sha256 = "sha256-iqrG/JgE4C3AsLUMwh2+uUy7UEmh66mBeX15q08pmzw=";
     };
   };
+  credit-remind = {
+    pname = "credit-remind";
+    version = "v0.0.1";
+    src = fetchFromGitHub {
+      owner = "ZenQy";
+      repo = "credit-remind";
+      rev = "v0.0.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D/HS6OfC4A=";
+    };
+    extract = {
+      "Cargo.lock" = ./. + "/sha256-qs9anQ3LY4wkOxFkDzwwAkD82wQvUJDT8D_HS6OfC4A=/Cargo.lock";
+    };
+  };
   einat = {
     pname = "einat";
     version = "v0.2.0";
@@ -69,21 +69,21 @@
   };
   fcitx5-pinyin-zenith = {
     pname = "fcitx5-pinyin-zenith";
-    version = "v2026.12.02";
+    version = "v2027.01.02";
     src = fetchurl {
-      url = "https://github.com/ZenQy/scel2dict/releases/download/v2026.12.02/zenith.dict";
-      sha256 = "sha256-Xi4mnx+MC3zZqi56kY/O9p5NnzuOwY/FRsS7XVjcFqQ=";
+      url = "https://github.com/ZenQy/scel2dict/releases/download/v2027.01.02/zenith.dict";
+      sha256 = "sha256-3BxSQ54plx/ZHRRctCJnBsjrxCVQvLytrXRRb5LH9ko=";
     };
   };
   freellmapi = {
     pname = "freellmapi";
-    version = "v0.16.90";
+    version = "v0.16.94";
     src = fetchFromGitHub {
       owner = "tashfeenahmed";
       repo = "freellmapi";
-      rev = "v0.16.90";
+      rev = "v0.16.94";
       fetchSubmodules = false;
-      sha256 = "sha256-CGn3aKj043yek4xhi30bdpumNFhYMqQsH9TTYH9ZxyE=";
+      sha256 = "sha256-osnQlBnqZT4mqj8rb5SzYsga8Ke2mOfJqxXRYd0jRas=";
     };
   };
   linux-flippy = {
@@ -157,13 +157,13 @@
   };
   rtp2httpd = {
     pname = "rtp2httpd";
-    version = "v3.18.1";
+    version = "v3.19.0";
     src = fetchFromGitHub {
       owner = "stackia";
       repo = "rtp2httpd";
-      rev = "v3.18.1";
+      rev = "v3.19.0";
       fetchSubmodules = false;
-      sha256 = "sha256-ZMsZaTeIgwPyRf5/km02NY6H2pi/EdO3m2iGyoATJk4=";
+      sha256 = "sha256-yf5q547IC/BTIr3Eq3T7OA1fbDUmmA1i6+5DKt5Ysfo=";
     };
   };
   wallpapers = {
